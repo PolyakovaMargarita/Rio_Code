@@ -1,0 +1,244 @@
+:root {
+  --bg: #eaf3fc;
+  --bg-elevated: #f5f9fe;
+  --surface: #ffffff;
+  --text: #13253a;
+  --text-secondary: #47607a;
+  --primary: #208aef;
+  --primary-pressed: #166ec2;
+  --accent: #ff7a45;
+  --border: #c5dcf3;
+  --shadow: 0 10px 30px rgba(19, 37, 58, 0.1);
+  --radius: 18px;
+  --max: 760px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 15% 10%, rgba(32, 138, 239, 0.16), transparent 36%),
+    radial-gradient(circle at 85% 0%, rgba(255, 122, 69, 0.12), transparent 38%),
+    linear-gradient(180deg, #f5f9fe 0%, var(--bg) 50%, #dfeefc 100%);
+}
+
+a {
+  color: var(--primary);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--primary-pressed);
+}
+
+.wrap {
+  width: min(100% - 2rem, var(--max));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.94);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.brand-badge {
+  width: 60px;
+  height: 60px;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #208aef 0%, #1463b8 100%);
+  color: #ffffff;
+  font-weight: 800;
+  font-size: 1.35rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  letter-spacing: -0.02em;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.65rem;
+  line-height: 1.18;
+}
+
+.brand p {
+  margin: 0.25rem 0 0;
+  color: var(--text-secondary);
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1.25rem 0 1.5rem;
+}
+
+.nav a {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.nav a:hover,
+.nav a[aria-current="page"] {
+  border-color: var(--primary);
+  background: var(--bg-elevated);
+  color: var(--primary-pressed);
+}
+
+.lang-switch {
+  display: inline-flex;
+  gap: 0.5rem;
+  margin: 0 0 1.25rem;
+  font-size: 0.9rem;
+}
+
+.lang-switch a {
+  padding: 0.3rem 0.7rem;
+  border-radius: 8px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.hero-actions {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.35rem;
+}
+
+.btn {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 14px;
+  padding: 0.9rem 1.1rem;
+  border: 2px solid transparent;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  color: #ffffff;
+  background: var(--primary-pressed);
+}
+
+.btn-secondary {
+  background: var(--bg-elevated);
+  border-color: var(--border);
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  border-color: var(--primary);
+  color: var(--primary-pressed);
+}
+
+.features {
+  display: grid;
+  gap: 0.75rem;
+  margin: 1.25rem 0;
+}
+
+.feature-item {
+  padding: 0.9rem 1rem;
+  border-radius: 12px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.feature-item strong {
+  display: block;
+  margin-bottom: 0.25rem;
+}
+
+h2 {
+  margin: 1.75rem 0 0.65rem;
+  font-size: 1.22rem;
+}
+
+h3 {
+  margin: 1.25rem 0 0.45rem;
+  font-size: 1.05rem;
+}
+
+p,
+li {
+  line-height: 1.65;
+  color: var(--text);
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+hr.section-divider {
+  border: 0;
+  border-top: 1.5px dashed var(--border);
+  margin: 2.25rem 0;
+}
+
+.contact-box {
+  margin-top: 1rem;
+  padding: 1rem 1.15rem;
+  border-radius: 14px;
+  background: var(--bg-elevated);
+  border: 1.5px solid var(--border);
+}
+
+.meta {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.92rem;
+}
+
+code {
+  background: var(--bg-elevated);
+  padding: 0.12rem 0.35rem;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+
+@media (min-width: 640px) {
+  .hero-actions,
+  .features {
+    grid-template-columns: 1fr 1fr;
+  }
+}
